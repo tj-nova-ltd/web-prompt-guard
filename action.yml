@@ -1,0 +1,24 @@
+name: "Web Prompt Injection Guard"
+description: "Scan untrusted HTML/text fixtures or scraped docs for hidden CSS/comment/Unicode indirect prompt-injection attacks."
+author: "TJ NOVA LTD"
+inputs:
+  target:
+    description: "File path or HTTP/HTTPS URL to scan"
+    required: true
+  fail-on-injection:
+    description: "Exit 1 if any prompt-injection alert is detected"
+    required: false
+    default: "true"
+runs:
+  using: "composite"
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+    - name: Run web-prompt-guard
+      shell: bash
+      run: |
+        pip install --no-deps "${{ github.action_path }}"
+        FLAG=""
+        if [ "${{ inputs.fail-on-injection }}" = "true" ]; then FLAG="--fail-on-injection"; fi
+        web-prompt-guard "${{ inputs.target }}" --json $FLAG

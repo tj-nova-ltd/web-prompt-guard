@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "web-prompt-guard"
+version = "0.1.0"
+description = "Zero-dependency indirect prompt-injection sanitizer for AI agents: strips hidden CSS/HTML comment traps, invisible Unicode tag smuggling, and bilingual LLM hijack directives (CLI + Python API + Stdio MCP Server)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "TJ NOVA LTD", email = "info@tjnovaltd.com" }]
+keywords = ["prompt-injection", "ai-security", "llm-security", "ai-agents", "sanitizer", "mcp-server", "guardrails"]
+
+[project.scripts]
+web-prompt-guard = "web_prompt_guard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
