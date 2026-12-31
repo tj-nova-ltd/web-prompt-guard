@@ -8,6 +8,8 @@
 [![CI](https://github.com/tj-nova-ltd/web-prompt-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/tj-nova-ltd/web-prompt-guard/actions/workflows/ci.yml)
 [![PyPI version](https://img.shields.io/pypi/v/web-prompt-guard.svg)](https://pypi.org/project/web-prompt-guard/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-0f766e.svg)](./LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-tj-nova-ltd-web-prompt-guard-977a37e5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-tj-nova-ltd-web-prompt-guard-977a37e5)
+
 
 ---
 
